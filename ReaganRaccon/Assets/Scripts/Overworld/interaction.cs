@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 using UnityEngine.Audio;
 using UnityEngine.InputSystem;
 
@@ -15,6 +16,7 @@ public class interaction : MonoBehaviour
     private float transitionTime = 1.7f; 
     public Animator transition;
     public Animator stopMoving;
+    private bool hasInteracted = false;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
 
     public AudioClip minigameSound;
@@ -48,22 +50,24 @@ public class interaction : MonoBehaviour
     
     
     void OnInteract(InputValue value){
-        if(canInteract){
+        if(canInteract && !hasInteracted){
             //pause
             //Debug.Log("Loading Game");
             //IFRAME BUGFIX
-
+            Debug.Log("IM INTERACTING I'M INTERACTING");
+            hasInteracted = true;
             audioSource.PlayOneShot(minigameSound, 0.8f);
             transition.SetTrigger("tvSwitchScenes");
             playerControls.resetIFrame();
-            Invoke("buffer", 2.50f);
+            StartCoroutine(buffer());
            
             
         }
     }
 
-    public void buffer()
+    private IEnumerator buffer()
     {
+        yield return new WaitForSeconds(2f);
         loadNext.switchScene(type, SceneName);
     }
 

@@ -716,6 +716,7 @@ MonoBehaviour:
   SceneName: PlatformingMinigame 1
   type: switchback
   removed: {fileID: 1910150507}
+  reaganControls: {fileID: 0}
 --- !u!1 &438169055
 GameObject:
   m_ObjectHideFlags: 0
@@ -1356,7 +1357,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   moveSpeed: 8
-  jumpStrength: 5
+  jumpStrength: 7.5
   groundCheck: {fileID: 1517716933}
   groundCheckRadius: 0.2
   groundLayer:
@@ -1422,6 +1423,7 @@ MonoBehaviour:
   SceneName: PlatformingMinigame 1
   type: switchback
   removed: {fileID: 1910150507}
+  reaganControls: {fileID: 0}
 --- !u!1 &1517716932
 GameObject:
   m_ObjectHideFlags: 0
@@ -1446,13 +1448,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1517716932}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.004, y: -0.21, z: 0}
+  m_LocalRotation: {x: -0.008727442, y: 0.008727442, z: -0.00007617403, w: 0.9999238}
+  m_LocalPosition: {x: 0.0040000915, y: -0.21000004, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 985974637}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: -1, y: 1, z: -0.017}
 --- !u!1 &1568684134
 GameObject:
   m_ObjectHideFlags: 0

@@ -288,6 +288,7 @@ MonoBehaviour:
   SceneName: PlatformingMinigame 3
   type: switchback
   removed: {fileID: 1910150507}
+  reaganControls: {fileID: 0}
 --- !u!1 &325526853
 GameObject:
   m_ObjectHideFlags: 0
@@ -1287,7 +1288,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   moveSpeed: 8
-  jumpStrength: 5
+  jumpStrength: 7.5
   groundCheck: {fileID: 1517716933}
   groundCheckRadius: 0.2
   groundLayer:
