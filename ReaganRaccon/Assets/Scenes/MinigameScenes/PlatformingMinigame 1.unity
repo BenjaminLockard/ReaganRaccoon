@@ -1361,7 +1361,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   moveSpeed: 8
-  jumpStrength: 5
+  jumpStrength: 7.5
   groundCheck: {fileID: 1517716933}
   groundCheckRadius: 0.2
   groundLayer:
