@@ -9,9 +9,6 @@ public class RewardManager : MonoBehaviour
     [Header("Reward Window")]
     public GameObject rewardWindow;
 
-    [Header("Lose Window")]
-    public GameObject loseWindow;
-
     [Header("Player Controls")]
     public PlayerInput overworldInput;
 
@@ -41,9 +38,6 @@ public class RewardManager : MonoBehaviour
     {
         if (rewardWindow != null)
             rewardWindow.SetActive(false);
-
-        if (loseWindow != null)
-            loseWindow.SetActive(false);
     }
 
     void Update()
@@ -51,8 +45,7 @@ public class RewardManager : MonoBehaviour
         if (!resultWindowOpen)
             return;
 
-        // Prevent the final minigame input from
-        // immediately closing the result window.
+        // Prevent accidental immediate closing.
         if (Time.unscaledTime - windowOpenedTime < 0.25f)
             return;
 
@@ -62,7 +55,10 @@ public class RewardManager : MonoBehaviour
         if (Keyboard.current != null)
         {
             keyboardPressed =
-                Keyboard.current.eKey.wasPressedThisFrame ||
+                Keyboard.current.wKey.wasPressedThisFrame ||
+                Keyboard.current.aKey.wasPressedThisFrame ||
+                Keyboard.current.sKey.wasPressedThisFrame ||
+                Keyboard.current.dKey.wasPressedThisFrame ||
                 Keyboard.current.spaceKey.wasPressedThisFrame;
         }
 
@@ -89,9 +85,6 @@ public class RewardManager : MonoBehaviour
         if (overworldInput != null)
             overworldInput.enabled = false;
 
-        if (loseWindow != null)
-            loseWindow.SetActive(false);
-
         ChooseRandomReward();
 
         if (rewardWindow != null)
@@ -104,6 +97,7 @@ public class RewardManager : MonoBehaviour
     }
 
     // Called when the player LOSES a minigame.
+    // Returns to the overworld without a popup.
     public void ShowLoseWindow()
     {
         if (resultWindowOpen)
@@ -111,19 +105,11 @@ public class RewardManager : MonoBehaviour
 
         GameManager.Instance.setRootTrue();
 
-        if (overworldInput != null)
-            overworldInput.enabled = false;
-
         if (rewardWindow != null)
             rewardWindow.SetActive(false);
 
-        // No random item is selected.
-        // No money is added.
-        if (loseWindow != null)
-            loseWindow.SetActive(true);
-
-        windowOpenedTime = Time.unscaledTime;
-        resultWindowOpen = true;
+        if (overworldInput != null)
+            overworldInput.enabled = true;
 
         Debug.Log("MINIGAME LOST! No reward awarded.");
     }
@@ -171,6 +157,7 @@ public class RewardManager : MonoBehaviour
         if (itemImageDisplay != null)
         {
             itemImageDisplay.sprite = chosenItem.itemImage;
+
             itemImageDisplay.enabled =
                 chosenItem.itemImage != null;
         }
@@ -178,7 +165,7 @@ public class RewardManager : MonoBehaviour
         Debug.Log("Player won: " + chosenItem.itemName);
     }
 
-    // Closes either result window.
+    // Closes the Reward Window.
     public void ContinueToMainGame()
     {
         if (!resultWindowOpen)
@@ -189,14 +176,12 @@ public class RewardManager : MonoBehaviour
         if (rewardWindow != null)
             rewardWindow.SetActive(false);
 
-        if (loseWindow != null)
-            loseWindow.SetActive(false);
-
         if (overworldInput != null)
             overworldInput.enabled = true;
 
-        Debug.Log("RESULT WINDOW CLOSED!");
+        Debug.Log("REWARD WINDOW CLOSED!");
     }
 }
+
 
 
