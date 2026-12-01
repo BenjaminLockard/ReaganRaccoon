@@ -59,6 +59,9 @@ TagManager:
   - name: Camping gear
     uniqueID: 3366270823
     locked: 0
+  - name: For Graves
+    uniqueID: 544934195
+    locked: 0
   - name: Trees
     uniqueID: 843793863
     locked: 0
