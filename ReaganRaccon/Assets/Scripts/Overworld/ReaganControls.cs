@@ -11,9 +11,9 @@ public class ReaganControls : MonoBehaviour
     public CamFollowPlayer cam;
 
     [Header("Movement")]
-    [SerializeField] private float maxSpeed = 5f;
-    [SerializeField] private float acceleration = 20f;
-    [SerializeField] private float deceleration = 25f;
+    [SerializeField] public float maxSpeed = 5f;
+    [SerializeField] public float acceleration = 20f;
+    [SerializeField] public float deceleration = 25f;
 
     private Vector2 moveInput;
     private Vector2 cursorInput;
@@ -26,9 +26,9 @@ public class ReaganControls : MonoBehaviour
     private Vector2 lastMoveDirection = Vector2.down;
 
     [Header("Dash")]
-    [SerializeField] private float dashSpeed = 15f;
+    [SerializeField] public float dashSpeed = 15f;
     [SerializeField] private float dashDuration = 0.15f;
-    [SerializeField] private float dashCooldown = 0.5f;
+    [SerializeField] public float dashCooldown = 0.5f;
 
     private bool isDashing;
     private float dashTimer;
@@ -516,54 +516,54 @@ public class ReaganControls : MonoBehaviour
 
 
 
-    public IEnumerator behaviorCoffee()
-    {
-        maxSpeed += 3.5f;
+    //public IEnumerator behaviorCoffee()
+    //{
+    //    maxSpeed += 3.5f;
         
-        acceleration += 7.5f;
-        yield return new WaitForSeconds(30f);
-        maxSpeed -= 3.5f;
+    //    acceleration += 7.5f;
+    //    yield return new WaitForSeconds(30f);
+    //    maxSpeed -= 3.5f;
 
-        acceleration -= 7.5f;
-    }
+    //    acceleration -= 7.5f;
+    //}
 
-    public IEnumerator behaviorSoda()
-    {
-        soda = true;
-        maxSpeed -= 3.5f;
-        dashSpeed += 2f;
-        deceleration -= 2.5f;
-        dashCooldown -= 0.5f;
-        yield return new WaitForSeconds(15f);
-        soda = false;
-        maxSpeed += 3.5f;
-        dashSpeed -= 2f;
-        deceleration += 2.5f;
-        dashCooldown += 0.5f;
+    //public IEnumerator behaviorSoda()
+    //{
+    //    soda = true;
+    //    maxSpeed -= 3.5f;
+    //    dashSpeed += 2f;
+    //    deceleration -= 2.5f;
+    //    dashCooldown -= 0.5f;
+    //    yield return new WaitForSeconds(15f);
+    //    soda = false;
+    //    maxSpeed += 3.5f;
+    //    dashSpeed -= 2f;
+    //    deceleration += 2.5f;
+    //    dashCooldown += 0.5f;
 
-    }
+    //}
 
-    public IEnumerator behaviorCotton()
-    {
-        yield return new WaitForSeconds(2f);
-        kibble = true;
-        soda = true;
-        maxSpeed += 7.5f;
-        deceleration += 7.5f;
-        acceleration += 7.5f;
-        dashSpeed += 7.5f;
-        yield return new WaitForSeconds(8f);
-        kibble = false;
-        soda = false;
-        maxSpeed -= 12.5f;
-        deceleration -= 15f;
-        acceleration -= 7.5f;
-        dashSpeed -= 12.5f;
-        yield return new WaitForSeconds(4f);
-        maxSpeed += 5f;
-        deceleration += 7.5f;
-        dashSpeed += 5f;
-    }
+    //public IEnumerator behaviorCotton()
+    //{
+    //    yield return new WaitForSeconds(2f);
+    //    kibble = true;
+    //    soda = true;
+    //    maxSpeed += 7.5f;
+    //    deceleration += 7.5f;
+    //    acceleration += 7.5f;
+    //    dashSpeed += 7.5f;
+    //    yield return new WaitForSeconds(8f);
+    //    kibble = false;
+    //    soda = false;
+    //    maxSpeed -= 12.5f;
+    //    deceleration -= 15f;
+    //    acceleration -= 7.5f;
+    //    dashSpeed -= 12.5f;
+    //    yield return new WaitForSeconds(4f);
+    //    maxSpeed += 5f;
+    //    deceleration += 7.5f;
+    //    dashSpeed += 5f;
+    //}
 
 
 }
