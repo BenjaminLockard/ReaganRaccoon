@@ -75,12 +75,14 @@ public class ClawMinigame : MonoBehaviour
             //The name of this script needs to be put in
             //then the script knows which one to destroy
         }
-        else{
+        else if(collision.gameObject.CompareTag("Lose") && finished != true){
             //runs the return sequence where the claw goes back up and you try again
             failed = true;
             finished = true;
+
             //rb.linearVelocity = new Vector2(0,0);
             //loadNext.switchScene("switchback","ClawMinigame");
+            loadNext.switchScene("switchback","ClawMinigame");
         }
 
     }
