@@ -100,13 +100,13 @@ public class TimeManager : MonoBehaviour
         //low time indication
         if (currentTime < 10f && !timeVeryLow)
         {
-            timerText.color = new Color(1f, 0f, 0f, 0f);
+            timerText.color = new Color(1f, 0f, 0f, 1f);
             timeVeryLow = true;
             audioSource.PlayOneShot(veryLowTimeSound, 0.5f);
 
         } else if (currentTime < 30f && !timeLow)
         {
-            timerText.color = new Color(1f, 0.5f, 0f, 0f);
+            timerText.color = new Color(1f, 0.65f, 0f, 1f);
             audioSource.PlayOneShot(lowTimeSound, 0.5f);
             timeLow = true;
         }
