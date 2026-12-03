@@ -708080,8 +708080,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: +30 SECONDS!
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: e5c66d1e785e14e75aef9a9b172d28ae, type: 2}
+  m_sharedMaterial: {fileID: -596161678910705582, guid: e5c66d1e785e14e75aef9a9b172d28ae, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -715198,8 +715198,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: +0.00
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
-  m_sharedMaterial: {fileID: 4706093671396767608, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: e5c66d1e785e14e75aef9a9b172d28ae, type: 2}
+  m_sharedMaterial: {fileID: -596161678910705582, guid: e5c66d1e785e14e75aef9a9b172d28ae, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1104796,6 +1104796,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1282631685}
     m_Modifications:
+    - target: {fileID: 122063994975356096, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: abc4202e9576f44d391ec3410c7270af, type: 2}
+    - target: {fileID: 122063994975356096, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 7322846595258658015, guid: abc4202e9576f44d391ec3410c7270af, type: 2}
+    - target: {fileID: 122063994975356096, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 759339412577143528, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: abc4202e9576f44d391ec3410c7270af, type: 2}
+    - target: {fileID: 759339412577143528, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 7322846595258658015, guid: abc4202e9576f44d391ec3410c7270af, type: 2}
+    - target: {fileID: 759339412577143528, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2542282756930881321, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
       propertyPath: m_Name
       value: TutorialPanel
@@ -1104911,6 +1104935,82 @@ PrefabInstance:
     - target: {fileID: 3947123007574132505, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
       propertyPath: m_Color.r
       value: 0.13207549
+      objectReference: {fileID: 0}
+    - target: {fileID: 4679005302801694118, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: abc4202e9576f44d391ec3410c7270af, type: 2}
+    - target: {fileID: 4679005302801694118, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 7322846595258658015, guid: abc4202e9576f44d391ec3410c7270af, type: 2}
+    - target: {fileID: 4679005302801694118, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5560366569373051540, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: abc4202e9576f44d391ec3410c7270af, type: 2}
+    - target: {fileID: 5560366569373051540, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 7322846595258658015, guid: abc4202e9576f44d391ec3410c7270af, type: 2}
+    - target: {fileID: 5560366569373051540, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_VerticalAlignment
+      value: 8192
+      objectReference: {fileID: 0}
+    - target: {fileID: 5560366569373051540, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5595073815376666135, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: e5c66d1e785e14e75aef9a9b172d28ae, type: 2}
+    - target: {fileID: 5595073815376666135, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -596161678910705582, guid: e5c66d1e785e14e75aef9a9b172d28ae, type: 2}
+    - target: {fileID: 5595073815376666135, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5625771504342877380, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: abc4202e9576f44d391ec3410c7270af, type: 2}
+    - target: {fileID: 5625771504342877380, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 7322846595258658015, guid: abc4202e9576f44d391ec3410c7270af, type: 2}
+    - target: {fileID: 5625771504342877380, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6993053422020434375, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: abc4202e9576f44d391ec3410c7270af, type: 2}
+    - target: {fileID: 6993053422020434375, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 7322846595258658015, guid: abc4202e9576f44d391ec3410c7270af, type: 2}
+    - target: {fileID: 6993053422020434375, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9024203038380344227, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: e5c66d1e785e14e75aef9a9b172d28ae, type: 2}
+    - target: {fileID: 9024203038380344227, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -596161678910705582, guid: e5c66d1e785e14e75aef9a9b172d28ae, type: 2}
+    - target: {fileID: 9024203038380344227, guid: 1b6874549199c99418b2b5d2635e8e0f, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
