@@ -1,4 +1,3 @@
-
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Collections;
@@ -21,6 +20,11 @@ public class TimeManager : MonoBehaviour
    [SerializeField] private MoneyManager moneyManager;
 
    public TMP_Text timerText;
+
+    
+    bool timeLow = false, timeVeryLow = false;
+    public AudioClip lowTimeSound, veryLowTimeSound;
+    public AudioSource audioSource;
 
     IEnumerator Type(TMP_Text dest, string text, float typeSpeed)
     {
@@ -73,6 +77,11 @@ public class TimeManager : MonoBehaviour
 
     void Start()
     {
+        if (audioSource == null)
+        {
+            audioSource = GetComponent<AudioSource>();
+        }
+
         currentTime = baseTime;
 
         // Timer waits until the ranger dialogue ends.
@@ -87,6 +96,20 @@ public class TimeManager : MonoBehaviour
             return;
 
         currentTime -= Time.deltaTime;
+
+        //low time indication
+        if (currentTime < 10f && !timeVeryLow)
+        {
+            timerText.color = new Color(1f, 0f, 0f, 0f);
+            timeVeryLow = true;
+            audioSource.PlayOneShot(veryLowTimeSound, 0.5f);
+
+        } else if (currentTime < 30f && !timeLow)
+        {
+            timerText.color = new Color(1f, 0.5f, 0f, 0f);
+            audioSource.PlayOneShot(lowTimeSound, 0.5f);
+            timeLow = true;
+        }
 
         if (currentTime <= 0f)
         {
