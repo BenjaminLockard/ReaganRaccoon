@@ -301,6 +301,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: FadeOut 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5423696680777498701, guid: 0ee8a9e1fed82a846a0b5329ef89b73a, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 41cdca923079ccd4f823103fadb33e4f, type: 2}
+    - target: {fileID: 5423696680777498701, guid: 0ee8a9e1fed82a846a0b5329ef89b73a, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -5518474534776970363, guid: 41cdca923079ccd4f823103fadb33e4f, type: 2}
+    - target: {fileID: 5423696680777498701, guid: 0ee8a9e1fed82a846a0b5329ef89b73a, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8358765299762162838, guid: 0ee8a9e1fed82a846a0b5329ef89b73a, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -1388,6 +1400,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1910150508}
     m_Modifications:
+    - target: {fileID: 269227258740159375, guid: 02f00df5d6f574361b187fa9b953061d, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 41cdca923079ccd4f823103fadb33e4f, type: 2}
+    - target: {fileID: 269227258740159375, guid: 02f00df5d6f574361b187fa9b953061d, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -5518474534776970363, guid: 41cdca923079ccd4f823103fadb33e4f, type: 2}
+    - target: {fileID: 269227258740159375, guid: 02f00df5d6f574361b187fa9b953061d, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2345480480382826321, guid: 02f00df5d6f574361b187fa9b953061d, type: 3}
       propertyPath: timeLimit
       value: 9
@@ -1578,6 +1602,7 @@ Transform:
   - {fileID: 1008563668}
   - {fileID: 1489412624}
   - {fileID: 1696712704}
+  - {fileID: 2129813151}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2102788399
@@ -1774,11 +1799,11 @@ Transform:
   m_GameObject: {fileID: 2129813149}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 539.078, y: 290.93277, z: 0}
+  m_LocalPosition: {x: 536.03894, y: 291.9482, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1910150508}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2129813152
 MonoBehaviour:
@@ -1798,4 +1823,3 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1910150508}
-  - {fileID: 2129813151}

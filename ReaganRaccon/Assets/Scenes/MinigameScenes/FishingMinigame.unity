@@ -179,6 +179,18 @@ PrefabInstance:
       propertyPath: m_text
       value: DODGE
       objectReference: {fileID: 0}
+    - target: {fileID: 5423696680777498701, guid: 0ee8a9e1fed82a846a0b5329ef89b73a, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 41cdca923079ccd4f823103fadb33e4f, type: 2}
+    - target: {fileID: 5423696680777498701, guid: 0ee8a9e1fed82a846a0b5329ef89b73a, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -5518474534776970363, guid: 41cdca923079ccd4f823103fadb33e4f, type: 2}
+    - target: {fileID: 5423696680777498701, guid: 0ee8a9e1fed82a846a0b5329ef89b73a, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6969425515229193735, guid: 0ee8a9e1fed82a846a0b5329ef89b73a, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 230.48671
@@ -586,8 +598,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
-  m_sharedMaterial: {fileID: 4706093671396767608, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 41cdca923079ccd4f823103fadb33e4f, type: 2}
+  m_sharedMaterial: {fileID: -5518474534776970363, guid: 41cdca923079ccd4f823103fadb33e4f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -775,7 +787,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1391004129
-  m_SortingLayer: 7
+  m_SortingLayer: 9
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7946181943368753001, guid: 4a202631d12d0439dab5a3713690a4e5, type: 3}

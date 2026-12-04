@@ -60,6 +60,7 @@ public class interaction : MonoBehaviour
             transition.SetTrigger("tvSwitchScenes");
             playerControls.resetIFrame();
             StartCoroutine(buffer());
+            
            
             
         }
@@ -69,6 +70,9 @@ public class interaction : MonoBehaviour
     {
         yield return new WaitForSeconds(2f);
         loadNext.switchScene(type, SceneName);
+         yield return new WaitForSeconds(0.5f);
+         transition.SetTrigger("tvSwitchScenes");
+         
     }
 
 
