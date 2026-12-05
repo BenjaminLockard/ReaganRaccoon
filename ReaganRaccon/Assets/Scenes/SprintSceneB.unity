@@ -299349,7 +299349,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2287266622474569010, guid: 08225669174644a51a10d006546ab439, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 08225669174644a51a10d006546ab439, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -714597,7 +714597,7 @@ MonoBehaviour:
     choice2ReplyPortrait: {fileID: 21300000, guid: 6ef79f2e5fecf41f0bd2a2934cb4aa7c, type: 3}
     choice3ReplyPortrait: {fileID: 21300000, guid: ccf4ac88625324da28f7217ba2335dee, type: 3}
     choice1ReaganPortrait: {fileID: 21300000, guid: 8a06002c1f6974c299b1ec385814341f, type: 3}
-    choice2ReaganPortrait: {fileID: -1072137621703592839, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
+    choice2ReaganPortrait: {fileID: 21300000, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
     choice3ReaganPortrait: {fileID: 21300000, guid: 27df1034cfd1448fdbe7776c2e4b2faf, type: 3}
     choice1TimeChange: -30
     choice2TimeChange: -30
@@ -714625,8 +714625,8 @@ MonoBehaviour:
     choice1ReplyPortrait: {fileID: 21300000, guid: ccf4ac88625324da28f7217ba2335dee, type: 3}
     choice2ReplyPortrait: {fileID: 21300000, guid: eb9157eff2d33494388cd35cd25d82f0, type: 3}
     choice3ReplyPortrait: {fileID: 21300000, guid: 6ef79f2e5fecf41f0bd2a2934cb4aa7c, type: 3}
-    choice1ReaganPortrait: {fileID: -1072137621703592839, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
-    choice2ReaganPortrait: {fileID: -1072137621703592839, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
+    choice1ReaganPortrait: {fileID: 21300000, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
+    choice2ReaganPortrait: {fileID: 21300000, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
     choice3ReaganPortrait: {fileID: 21300000, guid: 8a06002c1f6974c299b1ec385814341f, type: 3}
     choice1TimeChange: 30
     choice2TimeChange: 0
@@ -714656,7 +714656,7 @@ MonoBehaviour:
     choice3ReplyPortrait: {fileID: 21300000, guid: eb9157eff2d33494388cd35cd25d82f0, type: 3}
     choice1ReaganPortrait: {fileID: 21300000, guid: 27df1034cfd1448fdbe7776c2e4b2faf, type: 3}
     choice2ReaganPortrait: {fileID: 21300000, guid: 27df1034cfd1448fdbe7776c2e4b2faf, type: 3}
-    choice3ReaganPortrait: {fileID: 2287266622474569010, guid: 08225669174644a51a10d006546ab439, type: 3}
+    choice3ReaganPortrait: {fileID: 21300000, guid: 08225669174644a51a10d006546ab439, type: 3}
     choice1TimeChange: 0
     choice2TimeChange: 30
     choice3TimeChange: -30
@@ -714686,12 +714686,12 @@ MonoBehaviour:
 
       Also, you can''t
       come in.'
-    choice1ReplyPortrait: {fileID: -8196486244809568696, guid: 2e263662c243e49a0b6ad84871fedd1b, type: 3}
+    choice1ReplyPortrait: {fileID: 21300000, guid: eb9157eff2d33494388cd35cd25d82f0, type: 3}
     choice2ReplyPortrait: {fileID: 21300000, guid: 6ef79f2e5fecf41f0bd2a2934cb4aa7c, type: 3}
     choice3ReplyPortrait: {fileID: 21300000, guid: bdda495a78e9d47358f5e91d4c8162b3, type: 3}
-    choice1ReaganPortrait: {fileID: -1072137621703592839, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
-    choice2ReaganPortrait: {fileID: 2287266622474569010, guid: 08225669174644a51a10d006546ab439, type: 3}
-    choice3ReaganPortrait: {fileID: -1072137621703592839, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
+    choice1ReaganPortrait: {fileID: 21300000, guid: 27df1034cfd1448fdbe7776c2e4b2faf, type: 3}
+    choice2ReaganPortrait: {fileID: 21300000, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
+    choice3ReaganPortrait: {fileID: 21300000, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
     choice1TimeChange: 30
     choice2TimeChange: -30
     choice3TimeChange: -30
@@ -714718,7 +714718,7 @@ MonoBehaviour:
     choice1ReplyPortrait: {fileID: 21300000, guid: ccf4ac88625324da28f7217ba2335dee, type: 3}
     choice2ReplyPortrait: {fileID: 21300000, guid: eb9157eff2d33494388cd35cd25d82f0, type: 3}
     choice3ReplyPortrait: {fileID: 21300000, guid: eb9157eff2d33494388cd35cd25d82f0, type: 3}
-    choice1ReaganPortrait: {fileID: -1072137621703592839, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
+    choice1ReaganPortrait: {fileID: 21300000, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
     choice2ReaganPortrait: {fileID: 21300000, guid: 27df1034cfd1448fdbe7776c2e4b2faf, type: 3}
     choice3ReaganPortrait: {fileID: 21300000, guid: 27df1034cfd1448fdbe7776c2e4b2faf, type: 3}
     choice1TimeChange: 30
@@ -714776,9 +714776,9 @@ MonoBehaviour:
     npcReply2: Still sounds like you're a liability, man. I can't let you in.
     npcReply3: Sounds like you're a trouble maker then. You can't come in, man.
     choice1ReplyPortrait: {fileID: 21300000, guid: eb9157eff2d33494388cd35cd25d82f0, type: 3}
-    choice2ReplyPortrait: {fileID: -8196486244809568696, guid: 2e263662c243e49a0b6ad84871fedd1b, type: 3}
+    choice2ReplyPortrait: {fileID: 21300000, guid: 2e263662c243e49a0b6ad84871fedd1b, type: 3}
     choice3ReplyPortrait: {fileID: 21300000, guid: 6ef79f2e5fecf41f0bd2a2934cb4aa7c, type: 3}
-    choice1ReaganPortrait: {fileID: -1072137621703592839, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
+    choice1ReaganPortrait: {fileID: 21300000, guid: 8a06002c1f6974c299b1ec385814341f, type: 3}
     choice2ReaganPortrait: {fileID: 21300000, guid: 27df1034cfd1448fdbe7776c2e4b2faf, type: 3}
     choice3ReaganPortrait: {fileID: 21300000, guid: 27df1034cfd1448fdbe7776c2e4b2faf, type: 3}
     choice1TimeChange: 30
@@ -714809,7 +714809,7 @@ MonoBehaviour:
     choice1ReplyPortrait: {fileID: 21300000, guid: ccf4ac88625324da28f7217ba2335dee, type: 3}
     choice2ReplyPortrait: {fileID: 21300000, guid: 6ef79f2e5fecf41f0bd2a2934cb4aa7c, type: 3}
     choice3ReplyPortrait: {fileID: 21300000, guid: 6ef79f2e5fecf41f0bd2a2934cb4aa7c, type: 3}
-    choice1ReaganPortrait: {fileID: -1072137621703592839, guid: 6c8d88e7e7f8d4050b434d994cf76637, type: 3}
+    choice1ReaganPortrait: {fileID: 21300000, guid: 08225669174644a51a10d006546ab439, type: 3}
     choice2ReaganPortrait: {fileID: 21300000, guid: 27df1034cfd1448fdbe7776c2e4b2faf, type: 3}
     choice3ReaganPortrait: {fileID: 21300000, guid: 8a06002c1f6974c299b1ec385814341f, type: 3}
     choice1TimeChange: 30
@@ -717663,7 +717663,7 @@ MonoBehaviour:
   dialogueText: {fileID: 163383005}
   npcPortraitImage: {fileID: 1133676505}
   reaganPortraitImage: {fileID: 723932654}
-  reaganPortrait: {fileID: 21300000, guid: 5a6122c5128e84649b03d453107948dd, type: 3}
+  reaganPortrait: {fileID: 21300000, guid: 08225669174644a51a10d006546ab439, type: 3}
   speakingColor: {r: 1, g: 1, b: 1, a: 1}
   dimmedColor: {r: 0.45, g: 0.45, b: 0.45, a: 1}
   dialogueChoices: {fileID: 447574656}
@@ -717675,8 +717675,8 @@ MonoBehaviour:
   timer: {fileID: 542664915}
   timePopup: {fileID: 1757369394}
   badChoicesToReject: 3
-  rejectionDialogue: That's three red flags in a row! You're not coming into these
-    campgrounds!
+  rejectionDialogue: Dude, I don't get paid enough for this! You seem like a red
+    flag, so you can't come in, man!
   rejectionPortrait: {fileID: 21300000, guid: 6ef79f2e5fecf41f0bd2a2934cb4aa7c, type: 3}
   guySound: {fileID: 8300000, guid: 2c452c77ef89c60489c7bccf363e10c7, type: 3}
   reaganSound: {fileID: 8300000, guid: 336be092a26ce724ab01ad226ab8b3a2, type: 3}
