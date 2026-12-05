@@ -38,6 +38,8 @@ public class RewardManager : MonoBehaviour
     {
         if (rewardWindow != null)
             rewardWindow.SetActive(false);
+
+        ClawGroundFailure.ResetResult();
     }
 
     void Update()
@@ -45,7 +47,6 @@ public class RewardManager : MonoBehaviour
         if (!resultWindowOpen)
             return;
 
-        // Prevent accidental immediate closing.
         if (Time.unscaledTime - windowOpenedTime < 0.25f)
             return;
 
@@ -74,9 +75,18 @@ public class RewardManager : MonoBehaviour
             ContinueToMainGame();
     }
 
-    // Called when the player WINS a minigame.
+    // Called when a minigame returns with a reward.
     public void ShowRewardWindow()
     {
+        // Check whether the claw actually lost.
+        if (ClawGroundFailure.ClawFailed)
+        {
+            Debug.Log("Claw failed. Cancelling reward.");
+
+            ShowLoseWindow();
+            return;
+        }
+
         if (resultWindowOpen)
             return;
 
@@ -96,7 +106,6 @@ public class RewardManager : MonoBehaviour
         Debug.Log("MINIGAME WON!");
     }
 
-    // Called when the player LOSES a minigame.
     // Returns to the overworld without a popup.
     public void ShowLoseWindow()
     {
@@ -110,6 +119,8 @@ public class RewardManager : MonoBehaviour
 
         if (overworldInput != null)
             overworldInput.enabled = true;
+
+        ClawGroundFailure.ResetResult();
 
         Debug.Log("MINIGAME LOST! No reward awarded.");
     }
@@ -150,8 +161,7 @@ public class RewardManager : MonoBehaviour
         if (itemValueText != null)
         {
             itemValueText.text =
-                "Money Earned: $" +
-                chosenItem.itemValue.ToString("F2");
+                "Money Earned: $" + chosenItem.itemValue.ToString("F2");
         }
 
         if (itemImageDisplay != null)
@@ -165,7 +175,6 @@ public class RewardManager : MonoBehaviour
         Debug.Log("Player won: " + chosenItem.itemName);
     }
 
-    // Closes the Reward Window.
     public void ContinueToMainGame()
     {
         if (!resultWindowOpen)
@@ -182,6 +191,3 @@ public class RewardManager : MonoBehaviour
         Debug.Log("REWARD WINDOW CLOSED!");
     }
 }
-
-
-

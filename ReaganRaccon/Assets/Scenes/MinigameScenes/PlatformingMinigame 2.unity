@@ -272,6 +272,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Goal
   name: PlatformingMinigame 2
+  minigameTimer: {fileID: 1696712706}
 --- !u!114 &199081310
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1470,6 +1471,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7095778615518530331, guid: 02f00df5d6f574361b187fa9b953061d, type: 3}
   m_PrefabInstance: {fileID: 1696712703}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1696712706 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2345480480382826321, guid: 02f00df5d6f574361b187fa9b953061d, type: 3}
+  m_PrefabInstance: {fileID: 1696712703}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce4791c681f2248d889e7f00756e2bf5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MinigameTimer
 --- !u!1 &1903572876
 GameObject:
   m_ObjectHideFlags: 0

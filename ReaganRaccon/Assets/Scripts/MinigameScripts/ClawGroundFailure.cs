@@ -3,30 +3,44 @@ using UnityEngine;
 
 public class ClawGroundFailure : MonoBehaviour
 {
-    public ClawMinigame claw;
-    public MinigameFailure minigameFailure;
+    public static bool ClawFailed { get; private set; }
 
-    private bool failureTriggered = false;
+    private bool resultDecided = false;
+
+    void Awake()
+    {
+        ClawFailed = false;
+        resultDecided = false;
+    }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (failureTriggered || claw == null)
+        // Ignore collisions after winning or losing.
+        if (resultDecided)
             return;
 
-        if (other.GetComponentInParent<ClawMinigame>() != claw)
-            return;
-
-        if (minigameFailure == null)
+        // Player catches a prize.
+        if (other.CompareTag("Prize"))
         {
-            Debug.LogWarning("MinigameFailure not assigned!");
-            return;
+            ClawFailed = false;
+            resultDecided = true;
+
+            Debug.Log("CLAW WON - Reward allowed!");
         }
 
-        failureTriggered = true;
+        // Player hits the ground without a prize.
+        else if (other.CompareTag("Lose"))
+        {
+            ClawFailed = true;
+            resultDecided = true;
 
-        Debug.Log("CLAW HIT GROUND!");
+            Debug.Log("CLAW LOST - Reward blocked!");
+        }
+    }
 
-        minigameFailure.TriggerFailure();
+    public static void ResetResult()
+    {
+        ClawFailed = false;
     }
 }
 
