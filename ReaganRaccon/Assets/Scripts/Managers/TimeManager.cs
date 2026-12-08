@@ -52,6 +52,8 @@ public class TimeManager : MonoBehaviour
         if (currentTime <= 0f)
             return;
 
+
+        audioSource.PlayOneShot(veryLowTimeSound, 0.5f);
         ticking = true;
     }
 
