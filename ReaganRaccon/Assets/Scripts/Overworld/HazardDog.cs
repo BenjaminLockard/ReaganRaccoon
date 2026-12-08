@@ -34,6 +34,7 @@ public class HazardDog : MonoBehaviour
    private void Awake()
     {
         animator = GetComponent<Animator>();
+        rb = GetComponent<Rigidbody2D>();
     }
     public AudioClip aggroSound;
     public AudioSource audioSource;
@@ -132,8 +133,8 @@ public class HazardDog : MonoBehaviour
 
         animator.SetBool("isMoving", isMoving);
 
-        animator.SetFloat("InputX", desiredVelocity.x);
-        animator.SetFloat("InputY", currentVelocity.y);
+        animator.SetFloat("InputX", rb.velocity.x);
+        animator.SetFloat("InputY", rb.velocity.y);
 
         // Remember the last nonzero movement direction.
         if (desiredVelocity.sqrMagnitude > 0.01f)
