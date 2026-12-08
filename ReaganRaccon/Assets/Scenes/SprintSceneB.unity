@@ -101139,7 +101139,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1.8, y: 7.4}
+  m_AnchoredPosition: {x: 1.8, y: -2}
   m_SizeDelta: {x: 251.5834, y: 31.6478}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &523571069 stripped
@@ -116187,7 +116187,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8e77cb4f2ec498e418be650e1a92cd1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TimeManager
-  baseTime: 90
+  baseTime: 60
   currentTime: 0
   ticking: 1
   endgamePanel: {fileID: 1508578797}
@@ -530157,84 +530157,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3281631985414146945, guid: 1b0459ac841d1420d883c01283eddf37, type: 3}
   m_PrefabInstance: {fileID: 1000152605}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1002457272
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1002457273}
-  - component: {fileID: 1002457274}
-  m_Layer: 0
-  m_Name: NorthGate
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1002457273
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1002457272}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.23, y: -40.56, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2117462106}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!61 &1002457274
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1002457272}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0.58509386, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0, y: 0}
-    oldSize: {x: 0, y: 0}
-    newSize: {x: 0, y: 0}
-    adaptiveTilingThreshold: 0
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 8.707097, y: 1}
-  m_EdgeRadius: 0
 --- !u!1001 &1010309782
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -536388,7 +536310,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 50.6671, y: 0.00000095367}
+  m_AnchoredPosition: {x: 50.6671, y: -9.399997}
   m_SizeDelta: {x: 141.8753, y: 31.6478}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1213541275 stripped
@@ -714394,7 +714316,7 @@ RectTransform:
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
   m_AnchoredPosition: {x: -40, y: 190}
-  m_SizeDelta: {x: 110, y: 35}
+  m_SizeDelta: {x: 173.4623, y: 35}
   m_Pivot: {x: 1, y: 0}
 --- !u!114 &1654225917
 MonoBehaviour:
@@ -714549,8 +714471,8 @@ Transform:
   m_GameObject: {fileID: 1662349150}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -37.1233, y: -44.93, z: 0}
-  m_LocalScale: {x: 3.012552, y: 3.2168033, z: 3.012552}
+  m_LocalPosition: {x: -32.99, y: -42.69, z: 0}
+  m_LocalScale: {x: 3.012552, y: 4.2783484, z: 3.012552}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1731552847}
@@ -716713,7 +716635,7 @@ Transform:
   m_GameObject: {fileID: 1708621689}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -39.3, y: -46.6489, z: 0}
+  m_LocalPosition: {x: -34.4, y: -45.44, z: 0}
   m_LocalScale: {x: 3.012552, y: 3.2168033, z: 3.012552}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -719658,8 +719580,8 @@ Transform:
   m_GameObject: {fileID: 1841845463}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 7.82, y: -46.2, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 12.94, y: -45.22, z: 0}
+  m_LocalScale: {x: 1, y: 1.21, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2117462106}
@@ -1155389,7 +1155311,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1.7999821, y: -10.558}
+  m_AnchoredPosition: {x: 1.7999821, y: -19.957996}
   m_SizeDelta: {x: 251.5834, y: 31.6478}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2002411127 stripped
@@ -1180530,7 +1180452,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 413.5}
+  m_AnchoredPosition: {x: 0, y: 400.2}
   m_SizeDelta: {x: 300, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2054225233 stripped
@@ -1182129,7 +1182051,6 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1002457273}
   - {fileID: 1841845464}
   m_Father: {fileID: 1731552847}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1182146,7 +1182067,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CampEntranceGate
   dialogueManager: {fileID: 1757369395}
-  northGate: {fileID: 1002457274}
   westGate: {fileID: 1841845465}
 --- !u!1 &2119697607 stripped
 GameObject:
@@ -1182357,8 +1182277,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -245.00003, y: -187.99997}
-  m_SizeDelta: {x: -541.77527, y: -397.0632}
+  m_AnchoredPosition: {x: -245.00003, y: -194.79}
+  m_SizeDelta: {x: -541.7753, y: -408.87}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2130667193 stripped
 GameObject:
