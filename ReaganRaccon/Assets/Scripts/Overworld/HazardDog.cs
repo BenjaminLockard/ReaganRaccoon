@@ -17,6 +17,10 @@ public class HazardDog : MonoBehaviour
 
     public enum EnemyState { Patrolling, Chasing }
     public EnemyState currentState = EnemyState.Patrolling;
+    [Header("Animation")]
+    private Animator animator;
+    private Vector2 lastMoveDirection = Vector2.down;
+    private Vector2 moveInput;
 
     public GameObject target;
     private GameObject player;
@@ -26,7 +30,11 @@ public class HazardDog : MonoBehaviour
 
     // Current movement velocity.
     private Vector2 currentVelocity;
-
+    private Vector2 desiredVelocity;
+   private void Awake()
+    {
+        animator = GetComponent<Animator>();
+    }
     public AudioClip aggroSound;
     public AudioSource audioSource;
 
@@ -89,7 +97,7 @@ public class HazardDog : MonoBehaviour
         {
             direction.Normalize();
 
-            Vector2 desiredVelocity = direction * speed;
+           desiredVelocity = direction * speed;
 
             // Accelerate toward the desired velocity.
             currentVelocity = Vector2.MoveTowards(
@@ -109,6 +117,30 @@ public class HazardDog : MonoBehaviour
         }
 
         rb.linearVelocity = currentVelocity;
+        
+    }
+    // ANIMATION
+    private void UpdateAnimation()
+    {
+        Debug.Log(desiredVelocity.x);
+        Debug.Log(desiredVelocity.y);
+        if (animator == null)
+            return;
+
+        bool isMoving =
+            desiredVelocity.sqrMagnitude > 0.01f;
+
+        animator.SetBool("isMoving", isMoving);
+
+        animator.SetFloat("InputX", desiredVelocity.x);
+        animator.SetFloat("InputY", currentVelocity.y);
+
+        // Remember the last nonzero movement direction.
+        if (desiredVelocity.sqrMagnitude > 0.01f)
+        {
+            lastMoveDirection = desiredVelocity.normalized;
+        }
+
     }
 
 
