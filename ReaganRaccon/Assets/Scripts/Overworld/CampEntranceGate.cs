@@ -7,7 +7,6 @@ public class CampEntranceGate : MonoBehaviour
     public DialogueManager dialogueManager;
 
     [Header("Gate Colliders")]
-    public Collider2D northGate;
     public Collider2D westGate;
 
     void Start()
@@ -29,8 +28,6 @@ public class CampEntranceGate : MonoBehaviour
             !dialogueManager.IsEntryAllowed() ||
             dialogueManager.IsEntryDenied();
 
-        if (northGate != null)
-            northGate.enabled = shouldBlock;
 
         if (westGate != null)
             westGate.enabled = shouldBlock;
