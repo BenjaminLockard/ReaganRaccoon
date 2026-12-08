@@ -1245,7 +1245,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   timer: 0
-  surviveTimeLimit: 21
+  surviveTimeLimit: 16
   mainText: {fileID: 905749277}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
