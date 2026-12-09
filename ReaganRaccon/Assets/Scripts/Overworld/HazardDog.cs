@@ -1,3 +1,4 @@
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -123,24 +124,22 @@ public class HazardDog : MonoBehaviour
     // ANIMATION
     private void UpdateAnimation()
     {
-        Debug.Log(desiredVelocity.x);
-        Debug.Log(desiredVelocity.y);
+
         if (animator == null)
             return;
 
         bool isMoving =
-            desiredVelocity.sqrMagnitude > 0.01f;
+        currentVelocity.sqrMagnitude > 0.01f;
 
         animator.SetBool("isMoving", isMoving);
 
-        animator.SetFloat("InputX", rb.velocity.x);
-        animator.SetFloat("InputY", rb.velocity.y);
-
-        // Remember the last nonzero movement direction.
-        if (desiredVelocity.sqrMagnitude > 0.01f)
+        if (isMoving)
         {
-            lastMoveDirection = desiredVelocity.normalized;
+            lastMoveDirection = currentVelocity.normalized;
         }
+
+        animator.SetFloat("InputX", lastMoveDirection.x);
+        animator.SetFloat("InputY", -lastMoveDirection.y);
 
     }
 
@@ -243,6 +242,8 @@ public class HazardDog : MonoBehaviour
                 Chase();
                 break;
         }
+
+        UpdateAnimation();
 
         if (target != null)
         {
