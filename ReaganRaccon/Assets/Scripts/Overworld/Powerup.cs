@@ -51,7 +51,7 @@ public class Powerup : MonoBehaviour
             case "kibble":
                 StartKibble();
                 StartCoroutine(uiManager.PowerupDisplay(
-                    "Kibble", "Dogs will ignore you", 15f));
+                    "Kibble", "Foxes ignore you", 15f));
                 break;
 
             case "sandwich":

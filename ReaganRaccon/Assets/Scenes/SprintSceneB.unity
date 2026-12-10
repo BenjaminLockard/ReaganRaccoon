@@ -811,9 +811,9 @@ TilemapRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 843793863
-  m_SortingLayer: 6
-  m_SortingOrder: 1
+  m_SortingLayerID: 1391004129
+  m_SortingLayer: 9
+  m_SortingOrder: 40
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0.5, z: 0}
@@ -33915,7 +33915,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 4.435851, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -34172,9 +34172,9 @@ TilemapRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 843793863
-  m_SortingLayer: 6
-  m_SortingOrder: 5
+  m_SortingLayerID: 1391004129
+  m_SortingLayer: 9
+  m_SortingOrder: 40
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0.5, z: 0}
@@ -59781,10 +59781,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '* * * * * * * * * * * * * * * * * * * *'
+  m_text: '* * * * * * * * * * * * * * * * * * '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
-  m_sharedMaterial: {fileID: 4706093671396767608, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -64809,9 +64809,9 @@ TilemapRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 843793863
-  m_SortingLayer: 6
-  m_SortingOrder: 4
+  m_SortingLayerID: 1391004129
+  m_SortingLayer: 9
+  m_SortingOrder: 40
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0.5, z: 0}
@@ -91871,8 +91871,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 306.2, y: 193.14}
-  m_SizeDelta: {x: 166.7008, y: 45.8376}
+  m_AnchoredPosition: {x: 283.31082, y: 193.14}
+  m_SizeDelta: {x: 212.4792, y: 45.8376}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &386185071
 MonoBehaviour:
@@ -91960,7 +91960,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 1.387558, y: 0, z: 0, w: 0}
+  m_margin: {x: -4.161377, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -93798,9 +93798,9 @@ TilemapRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 843793863
-  m_SortingLayer: 6
-  m_SortingOrder: 0
+  m_SortingLayerID: 1391004129
+  m_SortingLayer: 9
+  m_SortingOrder: 40
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0.5, z: 0}
@@ -100986,7 +100986,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 5.1752157, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -116645,9 +116645,9 @@ TilemapRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 843793863
-  m_SortingLayer: 6
-  m_SortingOrder: 0
+  m_SortingLayerID: 1391004129
+  m_SortingLayer: 9
+  m_SortingOrder: 40
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0.5, z: 0}
@@ -536454,7 +536454,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 12.7, y: 23}
+  m_AnchoredPosition: {x: 12.7, y: 16}
   m_SizeDelta: {x: 315.8416, y: 48.8531}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1220373262
@@ -536479,8 +536479,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: TIME'S UP!
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
-  m_sharedMaterial: {fileID: 4706093671396767608, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -542290,7 +542290,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 6.6537876, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -714037,7 +714037,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 4.9, y: 28.800022}
+  m_AnchoredPosition: {x: 4.9, y: 21.800034}
   m_SizeDelta: {x: 315.8416, y: 48.8531}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1641228483
@@ -714062,8 +714062,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: TIME'S UP!
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
-  m_sharedMaterial: {fileID: 4706093671396767608, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -719953,9 +719953,9 @@ TilemapRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 843793863
-  m_SortingLayer: 6
-  m_SortingOrder: 2
+  m_SortingLayerID: 1391004129
+  m_SortingLayer: 9
+  m_SortingOrder: 40
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0.5, z: 0}
@@ -1109472,9 +1109472,9 @@ TilemapRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 843793863
-  m_SortingLayer: 6
-  m_SortingOrder: 3
+  m_SortingLayerID: 1391004129
+  m_SortingLayer: 9
+  m_SortingOrder: 40
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0.5, z: 0}
@@ -1154114,8 +1154114,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: you made  $500.00
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
-  m_sharedMaterial: {fileID: 4706093671396767608, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: e5c66d1e785e14e75aef9a9b172d28ae, type: 2}
+  m_sharedMaterial: {fileID: -596161678910705582, guid: e5c66d1e785e14e75aef9a9b172d28ae, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1154139,8 +1154139,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 40
-  m_fontSizeBase: 40
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1154178,7 +1154178,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -1.1468043, y: 0, z: 0, w: 0}
+  m_margin: {x: -46.947155, y: 0, z: -49.682236, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1154208,7 +1154208,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000013351, y: -25.853}
+  m_AnchoredPosition: {x: 0.000013351, y: -35.2}
   m_SizeDelta: {x: 354.5336, y: 48.853}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1981008386
@@ -1154741,10 +1154741,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '* * * * * * * * * * * * * * * * * * * *'
+  m_text: '* * * * * * * * * * * * * * * * * *'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
-  m_sharedMaterial: {fileID: 4706093671396767608, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1155691,7 +1155691,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 32.90002}
+  m_AnchoredPosition: {x: 0, y: 25.900032}
   m_SizeDelta: {x: 315.8416, y: 48.8531}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2008799428
@@ -1155716,8 +1155716,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: TIME'S UP!
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
-  m_sharedMaterial: {fileID: 4706093671396767608, guid: 41fdfe082422687419a31fd65c89049c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1156006,9 +1156006,9 @@ TilemapRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 843793863
-  m_SortingLayer: 6
-  m_SortingOrder: 6
+  m_SortingLayerID: 1391004129
+  m_SortingLayer: 9
+  m_SortingOrder: 40
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0.5, z: 0}
