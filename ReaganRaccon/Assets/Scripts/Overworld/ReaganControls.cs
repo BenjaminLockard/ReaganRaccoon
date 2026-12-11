@@ -65,7 +65,7 @@ public class ReaganControls : MonoBehaviour
 
     private float dizzyTimer;
 
-    private float iframeTimer;
+    public float iframeTimer;
 
     Vector2 desiredVelocity = Vector2.zero;
 
